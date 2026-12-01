@@ -31,14 +31,14 @@
   <img src="Images/0.webp" alt="详细系统监控 v4.0 系列" title="详细系统监控 v4.0 系列" width="900"/>
 </p>
 
-全新的 **4.0** 版本通过调用 Lua 脚本和更新插件的方式大幅优化了皮肤性能，同时还带来一些新特性，如增加了对 AMD CPU 的温度监控支持。详细内容请查看 [**更新笔记**](Documents/History.md)。
+全新的 **4.0** 版本通过调用 Lua 脚本和更新插件的方式大幅优化了皮肤性能，同时还带来一些新特性，如增加了对包含能效核心的现代 Intel CPU 的识别，以及 AMD CPU 的温度监控支持。详细内容请查看 [**更新笔记**](Documents/History.md)。
 
 
 ### 运行要求
 
 *  **系统要求：** 该皮肤至少需要 **Windows&reg; 7 SP1** 系统来满足最低程度的信息展示。若要使皮肤展示其全部功能，则需要 **64** 位 **Windows&reg; 10 Redstone 5 (1809)** 或更高版本系统。
 
-*  **环境要求：** [**.NET Framework 4.5**](https://www.microsoft.com/zh-cn/download/details.aspx?id=30653) 或更高版本，且已安装 [**PawnIO**](https://pawnio.eu) 驱动。
+*  **环境要求：** [**.NET Framework 4.5**](https://www.microsoft.com/zh-cn/download/details.aspx?id=30653) 或更高版本，且已安装 [**PawnIO**](https://pawnio.eu) 驱动和 [**Sysinternals**](https://apps.microsoft.com/detail/9p7knl5rwt25) 套件。
 
 *  **软件要求：** [**Rainmeter 4.5.1 r3540**](https://www.rainmeter.net/) 或更高版本。
 

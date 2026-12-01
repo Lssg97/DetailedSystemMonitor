@@ -9,21 +9,24 @@
 -- 定义 GPU 引擎类型白名单
 local ENGINES = {
     "3D", "Copy", "VideoEncode", "VideoDecode", "VideoProcessing", "LegacyOverlay", "GDIRender", "Compute", "Security", "Graphics", "VR", "Cuda"
+    -- , "VideoCodec", "VideoJPEG", "Timer", "JPEGDecode", "OFA", "GSC"
 }
 
 
--- 去除 "GDI Render" 的空格，匹配为白名单中的标准引擎类型
+-- 去除获取名称中的空格和下划线，匹配为白名单中的标准引擎类型（忽略大小写）
 local function normalizeEngine(raw)
     if not raw then return nil end
-    local key = raw:gsub("%s+", "")
+    local key = raw:gsub("[%s_]+", ""):lower()
     for _, e in ipairs(ENGINES) do
-        if e:lower() == key:lower() then return e end
+        if key:find(e:lower(), 1, true) then return e end
     end
-    return nil
+    -- 去除 NPU 引擎
+    if key == "neural" then return nil end
+    return "Other"
 end
 
 local function extractEngine(instName)
-    return normalizeEngine(instName:match("engtype_(.+)$"))
+    return normalizeEngine(instName:match("engtype_(.+)%d*$"))
 end
 
 

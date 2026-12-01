@@ -2,6 +2,11 @@
 
 
 
+#### 2026年12月1日
+
+<img src="https://img.shields.io/badge/-%E6%96%B0%E5%A2%9E-blue?style=plastic" alt="新增" align="top" height="24" />　　增加对区分性能核心和能效核心的现代 CPU 的识别。包括对更多逻辑核心数量可能性的识别，及突出显示能效核心）。
+
+
 #### 2026年11月28日
 
 <img src="https://img.shields.io/badge/-%E5%88%A0%E9%99%A4-red?style=plastic" alt="删除" align="top" height="24" />　　不再通过“CoreTemp”插件监测 AMD 核显温度。

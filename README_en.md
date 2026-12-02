@@ -17,9 +17,9 @@
 
 ### Navigation
 
-| [**Requirements**](./README.md/#Requirements) | [**Installation**](./README.md/#Installation) | [**Changelog**](./README.md/#Changelog) | [**Troubleshooting**](./README.md/#Troubleshooting) |
+| [**Requirements**](./README_en.md/#Requirements) | [**Installation**](./README_en.md/#Installation) | [**Changelog**](./README_en.md/#Changelog) | [**Troubleshooting**](./README_en.md/#Troubleshooting) |
 | :-: | :-: | :-: | :-: |
-| [**Contributing**](./README.md/#Contributing) | [**License**](./README.md/#License) | [**Disclaimer**](./README.md/#Disclaimer) | [**Contact**](./README.md/#Contact) |
+| [**Contributing**](./README_en.md/#Contributing) | [**License**](./README_en.md/#License) | [**Disclaimer**](./README_en.md/#Disclaimer) | [**Contact**](./README_en.md/#Contact) |
 
 <br />
 
@@ -67,7 +67,7 @@ The all-new **4.0** version significantly optimizes skin performance by calling 
 
 　　The following are problems you may encounter (Simplified Chinese):
 
-| | Problem |
+| | Problems |
 | :-: | - |
 | 1 | [Why does the skin look very small on my computer?](Documents/Q%26A.md#1-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8%E6%88%91%E7%9A%84%E7%94%B5%E8%84%91%E4%B8%8A%E7%9A%AE%E8%82%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%BE%88%E5%B0%8F) |
 | 2 | [Why does the skin look different from the screenshots, as if something is missing?](Documents/Q%26A.md#2-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E7%9A%84%E7%9A%AE%E8%82%A4%E5%92%8C%E5%9B%BE%E7%89%87%E5%B1%95%E7%A4%BA%E7%9A%84%E4%B8%8D%E4%B8%80%E6%A0%B7%E6%84%9F%E8%A7%89%E7%BC%BA%E4%B8%9C%E8%A5%BF) |
@@ -89,7 +89,7 @@ If your problem is not in the list above, you can submit an <a href="../../issue
 
 *  If you are just an ordinary Rainmeter user, are not very familiar with how Rainmeter skins work or how their files are structured, and simply have better suggestions or requirements for usage, you can submit an <a href="../../issues/new"><img src="https://img.shields.io/badge/-Issue-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIElzc3VlcyBpY29uPC90aXRsZT48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04IDkuNWExLjUgMS41IDAgMTAwLTMgMS41IDEuNSAwIDAwMCAzek04IDBhOCA4IDAgMTAwIDE2QTggOCAwIDAwOCAwek0xLjUgOGE2LjUgNi41IDAgMTExMyAwIDYuNSA2LjUgMCAwMS0xMyAweiIgZmlsbD0iIzMzMzMzMyIgLz48L3N2Zz4=" alt="Issue" align="top" height="24" /></a> in this repository. I will add your suggestions or requirements to the next version update as appropriate.
 
-*  If you already understand how DSM works and how its files are structured, and have already modified a copy of this skin, but are not very familiar with GitHub team workflow, you can send your modified version of the skin with a description of the changes through the [**Contact**](../../#Contact) section below.
+*  If you already understand how DSM works and how its files are structured, and have already modified a copy of this skin, but are not very familiar with GitHub team workflow, you can send your modified version of the skin with a description of the changes through the [**Contact**](./README_en.md/#Contact) section below.
 
 *  If you already understand how DSM works and how its files are structured, and are also familiar with Git and GitHub team workflow, you can choose to <a href="../../fork"><img src="https://img.shields.io/badge/-Fork-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIEZvcmsgaWNvbjwvdGl0bGU+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNSAzLjI1YS43NS43NSAwIDExLTEuNSAwIC43NS43NSAwIDAxMS41IDB6bTAgMi4xMjJhMi4yNSAyLjI1IDAgMTAtMS41IDB2Ljg3OEEyLjI1IDIuMjUgMCAwMDUuNzUgOC41aDEuNXYyLjEyOGEyLjI1MSAyLjI1MSAwIDEwMS41IDBWOC41aDEuNWEyLjI1IDIuMjUgMCAwMDIuMjUtMi4yNXYtLjg3OGEyLjI1IDIuMjUgMCAxMC0xLjUgMHYuODc4YS43NS43NSAwIDAxLS43NS43NWgtNC41QS43NS43NSAwIDAxNSA2LjI1di0uODc4em0zLjc1IDcuMzc4YS43NS43NSAwIDExLTEuNSAwIC43NS43NSAwIDAxMS41IDB6bTMtOC43NWEuNzUuNzUgMCAxMDAtMS41Ljc1Ljc1IDAgMDAwIDEuNXoiIGZpbGw9IiMzMzMzMzMiIC8+PC9zdmc+" alt="Fork" align="top" height="24" /></a> this repository, create your own repository, and make modifications. Participate in the maintenance of DSM through <a href="https://github.com/Lssg97/DetailedSystemMonitor/compare/develop...develop"><img src="https://img.shields.io/badge/-Pull%20requests-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIFB1bGxzIGljb248L3RpdGxlPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcuMTc3IDMuMDczTDkuNTczLjY3N0EuMjUuMjUgMCAwMTEwIC44NTR2NC43OTJhLjI1LjI1IDAgMDEtLjQyNy4xNzdMNy4xNzcgMy40MjdhLjI1LjI1IDAgMDEwLS4zNTR6TTMuNzUgMi41YS43NS43NSAwIDEwMCAxLjUuNzUuNzUgMCAwMDAtMS41em0tMi4yNS43NWEyLjI1IDIuMjUgMCAxMTMgMi4xMjJ2NS4yNTZhMi4yNTEgMi4yNTEgMCAxMS0xLjUgMFY1LjM3MkEyLjI1IDIuMjUgMCAwMTEuNSAzLjI1ek0xMSAyLjVoLTFWNGgxYTEgMSAwIDAxMSAxdjUuNjI4YTIuMjUxIDIuMjUxIDAgMTAxLjUgMFY1QTIuNSAyLjUgMCAwMDExIDIuNXptMSAxMC4yNWEuNzUuNzUgMCAxMTEuNSAwIC43NS43NSAwIDAxLTEuNSAwek0zLjc1IDEyYS43NS43NSAwIDEwMCAxLjUuNzUuNzUgMCAwMDAtMS41eiIgZmlsbD0iIzMzMzMzMyIgLz48L3N2Zz4=" alt="Pull requests" align="top" height="24" /></a>.
 

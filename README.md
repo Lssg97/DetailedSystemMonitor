@@ -12,8 +12,7 @@
 </p>
 <br />
 <p align="center">
-  <a href="/README_en.md">English</a>・
-  <a href="/README.md">简体中文</a>
+  <a href="/README_en.md">English</a>・<a href="/README.md">简体中文</a>
 </p>
 
 
@@ -42,12 +41,12 @@
 
 *  **软件要求：** [**Rainmeter 4.5.1 r3540**](https://www.rainmeter.net/) 或更高版本。
 
-*  **其它要求：** 用户须**以管理员身份运行** Rainmeter 来成功获取 CPU 温度。关于如何设置**以管理员身份自启动 Rainmeter**，请查看 [**问题解答#6**](Documents/Q%26A.md#6-%E4%B8%BA%E4%BB%80%E4%B9%88cpu%E6%B8%A9%E5%BA%A6%E6%98%BE%E7%A4%BA%E4%B8%BAna)。
+*  **其它要求：** 用户须**以管理员身份运行** Rainmeter 来成功获取 CPU 温度。关于如何设置**以管理员身份自启动 Rainmeter**，请查看 [**问题解答 #6**](Documents/Q%26A.md#6-%E4%B8%BA%E4%BB%80%E4%B9%88cpu%E6%B8%A9%E5%BA%A6%E6%98%BE%E7%A4%BA%E4%B8%BAna)。
 
 
 ### 安装方法
 
-　　本皮肤的官方发行版会使用 Rainmeter 自带皮肤打包器进行打包，安装包扩展名为 `.rmskin`。已经拥有 Rainmeter 软件的用户可在此仓库直接 [**下载**](../../releases/download/v4.0/DetailedSystemMonitor_v_4.0.rmskin) 最新的版本安装包到您的计算机，直接双击文件安装。
+　　该皮肤的官方发行版会使用 Rainmeter 自带皮肤打包器进行打包，安装包扩展名为 `.rmskin`。已经拥有 Rainmeter 软件的用户可在此仓库直接 [**下载**](../../releases/download/v4.0/DetailedSystemMonitor_v_4.0.rmskin) 最新的版本安装包到您的计算机，直接双击文件安装。
 
 *  **Windows&reg; 7** 操作系统用户安装皮肤后，还需要安装 [**字体修复补丁**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin)，否则皮肤会显示异常。下载完成直接安装即可。非 **Windows&reg; 7** 操作系统用户则无需安装该补丁。
 
@@ -62,7 +61,7 @@
 
 ### 更新历史
 
-　　本皮肤的正式版本不会快速迭代，仅在累计更新到一定程度时才会发放新版皮肤安装包。您可以在 [**更新笔记**](Documents/History.md) 中查看历史更新记录。如果您想实时了解我最近的更新内容，可以关注本仓库的 <a href="../../tree/develop"><img src="https://img.shields.io/badge/-develop-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIEJyYW5jaGVzIGljb248L3RpdGxlPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTExLjc1IDIuNWEuNzUuNzUgMCAxMDAgMS41Ljc1Ljc1IDAgMDAwLTEuNXptLTIuMjUuNzVhMi4yNSAyLjI1IDAgMTEzIDIuMTIyVjZBMi41IDIuNSAwIDAxMTAgOC41SDZhMSAxIDAgMDAtMSAxdjEuMTI4YTIuMjUxIDIuMjUxIDAgMTEtMS41IDBWNS4zNzJhMi4yNSAyLjI1IDAgMTExLjUgMHYxLjgzNkEyLjQ5MiAyLjQ5MiAwIDAxNiA3aDRhMSAxIDAgMDAxLTF2LS42MjhBMi4yNSAyLjI1IDAgMDE5LjUgMy4yNXpNNC4yNSAxMmEuNzUuNzUgMCAxMDAgMS41Ljc1Ljc1IDAgMDAwLTEuNXpNMy41IDMuMjVhLjc1Ljc1IDAgMTExLjUgMCAuNzUuNzUgMCAwMS0xLjUgMHoiIGZpbGw9IiMzMzMzMzMiIC8+PC9zdmc+" alt="develop" align="top" height="24" /></a> 分支。
+　　该皮肤的正式版本不会快速迭代，仅在累计更新到一定程度时才会发放新版皮肤安装包。您可以在 [**更新笔记**](Documents/History.md) 中查看历史更新记录。如果您想实时了解我最近的更新内容，可以关注本仓库的 <a href="../../tree/develop"><img src="https://img.shields.io/badge/-develop-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIEJyYW5jaGVzIGljb248L3RpdGxlPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTExLjc1IDIuNWEuNzUuNzUgMCAxMDAgMS41Ljc1Ljc1IDAgMDAwLTEuNXptLTIuMjUuNzVhMi4yNSAyLjI1IDAgMTEzIDIuMTIyVjZBMi41IDIuNSAwIDAxMTAgOC41SDZhMSAxIDAgMDAtMSAxdjEuMTI4YTIuMjUxIDIuMjUxIDAgMTEtMS41IDBWNS4zNzJhMi4yNSAyLjI1IDAgMTExLjUgMHYxLjgzNkEyLjQ5MiAyLjQ5MiAwIDAxNiA3aDRhMSAxIDAgMDAxLTF2LS42MjhBMi4yNSAyLjI1IDAgMDE5LjUgMy4yNXpNNC4yNSAxMmEuNzUuNzUgMCAxMDAgMS41Ljc1Ljc1IDAgMDAwLTEuNXpNMy41IDMuMjVhLjc1Ljc1IDAgMTExLjUgMCAuNzUuNzUgMCAwMS0xLjUgMHoiIGZpbGw9IiMzMzMzMzMiIC8+PC9zdmc+" alt="develop" align="top" height="24" /></a> 分支。
 
 
 ### 遇到问题
@@ -82,14 +81,14 @@
 | 9 | [为什么电脑刚开机，但是“开机时长”已经好几天了？](Documents/Q%26A.md#9-%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%B5%E8%84%91%E5%88%9A%E5%BC%80%E6%9C%BA%E4%BD%86%E6%98%AF%E5%BC%80%E6%9C%BA%E6%97%B6%E9%95%BF%E5%B7%B2%E7%BB%8F%E5%A5%BD%E5%87%A0%E5%A4%A9%E4%BA%86) |
 | 10 | [为什么网络正常但无法显示“广域网 IP”或者“归属地”？](Documents/Q%26A.md#10-%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BD%91%E7%BB%9C%E6%AD%A3%E5%B8%B8%E4%BD%86%E6%97%A0%E6%B3%95%E6%98%BE%E7%A4%BA%E5%B9%BF%E5%9F%9F%E7%BD%91ip%E6%88%96%E8%80%85%E5%BD%92%E5%B1%9E%E5%9C%B0) |
 
-如果您的问题不在上述列表，可以在 [**中国雨滴美化社区**](https://bbs.rainmeter.cn/thread-290033-1-1.html) 或 [**rainmeter 百度贴吧**](https://tieba.baidu.com/p/6868066630) 下该皮肤所在的帖子进行回复或直接在本仓库发出 <a href="../../issues/new"><img src="https://img.shields.io/badge/-Issue-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIElzc3VlcyBpY29uPC90aXRsZT48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04IDkuNWExLjUgMS41IDAgMTAwLTMgMS41IDEuNSAwIDAwMCAzek04IDBhOCA4IDAgMTAwIDE2QTggOCAwIDAwOCAwek0xLjUgOGE2LjUgNi41IDAgMTExMyAwIDYuNSA2LjUgMCAwMS0xMyAweiIgZmlsbD0iIzMzMzMzMyIgLz48L3N2Zz4=" alt="Issue" align="top" height="24" /></a> 进行提问。
+如果您的问题不在上述列表，可以在 [**雨滴美化社区**](https://bbs.rainmeter.cn/thread-290033-1-1.html) 或 [**rainmeter 百度贴吧**](https://tieba.baidu.com/p/6868066630) 下该皮肤所在的帖子进行回复或直接在本仓库发出 <a href="../../issues/new"><img src="https://img.shields.io/badge/-Issue-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIElzc3VlcyBpY29uPC90aXRsZT48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04IDkuNWExLjUgMS41IDAgMTAwLTMgMS41IDEuNSAwIDAwMCAzek04IDBhOCA4IDAgMTAwIDE2QTggOCAwIDAwOCAwek0xLjUgOGE2LjUgNi41IDAgMTExMyAwIDYuNSA2LjUgMCAwMS0xMyAweiIgZmlsbD0iIzMzMzMzMyIgLz48L3N2Zz4=" alt="Issue" align="top" height="24" /></a> 进行提问。
 
 
 ### 参与维护
 
-　　如果您对本皮肤项目感兴趣，有关于本皮肤的更好意见或想法且愿意将你的想法分享给其他人，那么欢迎您加入本皮肤的维护过程。您可以根据自身情况在以下方式中选择一种参与维护：
+　　如果您对该皮肤项目感兴趣，有关于该皮肤的更好意见或想法且愿意将你的想法分享给其他人，那么欢迎您加入该皮肤的维护过程。您可以根据自身情况在以下方式中选择一种参与维护：
 
-* 如果您只是一名很普通的 Rainmeter 用户，不太了解 Rainmeter 皮肤的工作方式和文件构成，只是单纯的在使用上有更好的建议或者需求，那么可以在 [**中国雨滴美化社区**](https://bbs.rainmeter.cn/thread-290033-1-1.html) 或 [**rainmeter 百度贴吧**](https://tieba.baidu.com/p/6868066630) 下该皮肤所在的帖子进行回复，或直接在本仓库发出 <a href="../../issues/new"><img src="https://img.shields.io/badge/-Issue-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIElzc3VlcyBpY29uPC90aXRsZT48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04IDkuNWExLjUgMS41IDAgMTAwLTMgMS41IDEuNSAwIDAwMCAzek04IDBhOCA4IDAgMTAwIDE2QTggOCAwIDAwOCAwek0xLjUgOGE2LjUgNi41IDAgMTExMyAwIDYuNSA2LjUgMCAwMS0xMyAweiIgZmlsbD0iIzMzMzMzMyIgLz48L3N2Zz4=" alt="Issue" align="top" height="24" /></a> 提出。我将会视情况将您的建议或需求添加到下一次的版本更新中。
+* 如果您只是一名很普通的 Rainmeter 用户，不太了解 Rainmeter 皮肤的工作方式和文件构成，只是单纯的在使用上有更好的建议或者需求，那么可以在 [**雨滴美化社区**](https://bbs.rainmeter.cn/thread-290033-1-1.html) 或 [**rainmeter 百度贴吧**](https://tieba.baidu.com/p/6868066630) 下该皮肤所在的帖子进行回复，或直接在本仓库发出 <a href="../../issues/new"><img src="https://img.shields.io/badge/-Issue-rgba(240%2C246%2C252%2C50%25)?logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViIElzc3VlcyBpY29uPC90aXRsZT48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04IDkuNWExLjUgMS41IDAgMTAwLTMgMS41IDEuNSAwIDAwMCAzek04IDBhOCA4IDAgMTAwIDE2QTggOCAwIDAwOCAwek0xLjUgOGE2LjUgNi41IDAgMTExMyAwIDYuNSA2LjUgMCAwMS0xMyAweiIgZmlsbD0iIzMzMzMzMyIgLz48L3N2Zz4=" alt="Issue" align="top" height="24" /></a> 提出。我将会视情况将您的建议或需求添加到下一次的版本更新中。
 
 * 如果您已经了解该皮肤的工作方式和文件构成，已经修改了该皮肤的副本，但是不太了解 GitHub 的团队工作方式，可以通过下面的 [**联系作者**](../../#%E8%81%94%E7%B3%BB%E4%BD%9C%E8%80%85) 发送你的皮肤修改版本并附加修改内容说明。
 
@@ -106,9 +105,9 @@
 
 ### 其他声明
 
-　　目前该皮肤及其后续更新仅在 [GitHub](https://github.com/Lssg97/DetailedSystemMonitor) 仓库和 [Gitee](https://gitee.com/Lssg97/DetailedSystemMonitor) 仓库发布。官方下载渠道有 [GitHub](https://github.com/Lssg97/DetailedSystemMonitor) 仓库、[中国雨滴美化社区](https://bbs.rainmeter.cn/thread-290033-1-1.html) 和 [百度网盘](https://pan.baidu.com/s/1qs4fpEXaxHc3JcyXqNKOfQ)；更新信息的发布渠道包括：[中国雨滴美化社区](https://bbs.rainmeter.cn/thread-290033-1-1.html) 和 [rainmeter 百度贴吧](https://tieba.baidu.com/p/6868066630)。请各位用户认准以上链接。
+　　目前该皮肤及其后续更新仅在 [GitHub](https://github.com/Lssg97/DetailedSystemMonitor) 仓库和 [Gitee](https://gitee.com/Lssg97/DetailedSystemMonitor) 仓库发布。官方下载渠道有 [GitHub](https://github.com/Lssg97/DetailedSystemMonitor) 仓库、[雨滴美化社区](https://bbs.rainmeter.cn/thread-290033-1-1.html) 和 [百度网盘](https://pan.baidu.com/s/1qs4fpEXaxHc3JcyXqNKOfQ)；更新信息的发布渠道包括：[雨滴美化社区](https://bbs.rainmeter.cn/thread-290033-1-1.html) 和 [rainmeter 百度贴吧](https://tieba.baidu.com/p/6868066630)。请各位用户认准以上链接。
 
-　　该皮肤最初版本源自互联网，但原作者、创作时间等信息均已无从考证。本人于 2010 年得到该皮肤的原始版本副本，自 2015 年开始致力于维护该皮肤，并在 [中国雨滴美化社区](https://bbs.rainmeter.cn/) 发布过多次独立的版本更新（<https://bbs.rainmeter.cn/thread-141896-1-1.html>）。维护至今，该皮肤无论是结构上还是内容上都已和原始版本大相径庭，属于高度演绎作品。为致敬原始版本作者，该皮肤将继续作为原始版本的延续而发展。
+　　该皮肤最初版本源自互联网，但原作者、创作时间等信息均已无从考证。本人于 2010 年得到该皮肤的原始版本副本，自 2015 年开始致力于维护该皮肤，并在 [雨滴美化社区](https://bbs.rainmeter.cn/) 发布过多次独立的版本更新（<https://bbs.rainmeter.cn/thread-141896-1-1.html>）。维护至今，该皮肤无论是结构上还是内容上都已和原始版本大相径庭，属于高度演绎作品。为致敬原始版本作者，该皮肤将继续作为原始版本的延续而发展。
 
 　　该皮肤使用了四个其他开发者制作的 Rainmeter 第三方插件：[AMDPlugin.dll](https://forum.rainmeter.net/viewtopic.php?f=128&t=36120)（NaliLord）、[NvidiaGPU.dll](https://tieba.baidu.com/p/3242119308)（IZZZZZI）、[NetworkMonitor.dll](https://tieba.baidu.com/p/7750895623)（奴家可是贤狼）和 DeviceInfo.dll（[a1091817957](https://tieba.baidu.com/home/main/?un=a1091817957)）；旧版本皮肤还曾使用过 [AMDTemperature.dll](https://tieba.baidu.com/p/2221203992)（z100s）和 [CPUTemp.dll](https://tieba.baidu.com/p/6855002141)（DeadUniverse）；GPU Bar 配色方案由 [mzflh](https://tieba.baidu.com/home/main/?un=mzflh) 提供。感谢各位的技术支持和帮助。
 
@@ -116,7 +115,7 @@
 ### 联系作者
 
 <p>
-  <a href="mqqapi://card/show_pslcard?src_type=internal&version=1&uin=760265690&card_type=person&source=qrcode"><img src="https://img.shields.io/badge/-%20-rgba(0%2C0%2C0%2C0)?style=flat-square&logo=qq&logoColor=6a737d" alt="QQ" align="top" height="25" />760265690</a>
+  <a href="mqqapi://card/show_pslcard?src_type=internal&version=1&uin=760265690&card_type=person&source=qrcode"><img src="https://img.shields.io/badge/-%20-rgba(0%2C0%2C0%2C0)?style=flat-square&logo=qq&logoColor=6a737d" alt="QQ" align="top" height="25" />LssgNin97</a>
   <br />
   <a href="mailto:lssg97@163.com"><img src="https://img.shields.io/badge/-%20-rgba(0%2C0%2C0%2C0)?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+RW1haWwgaWNvbjwvdGl0bGU+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMS43NSAyQTEuNzUgMS43NSAwIDAwMCAzLjc1di43MzZhLjc1Ljc1IDAgMDAwIC4wMjd2Ny43MzdDMCAxMy4yMTYuNzg0IDE0IDEuNzUgMTRoMTIuNUExLjc1IDEuNzUgMCAwMDE2IDEyLjI1di04LjVBMS43NSAxLjc1IDAgMDAxNC4yNSAySDEuNzV6TTE0LjUgNC4wN3YtLjMyYS4yNS4yNSAwIDAwLS4yNS0uMjVIMS43NWEuMjUuMjUgMCAwMC0uMjUuMjV2LjMyTDggNy44OGw2LjUtMy44MXptLTEzIDEuNzR2Ni40NDFjMCAuMTM4LjExMi4yNS4yNS4yNWgxMi41YS4yNS4yNSAwIDAwLjI1LS4yNVY1LjgwOUw4LjM4IDkuMzk3YS43NS43NSAwIDAxLS43NiAwTDEuNSA1LjgwOXoiIGZpbGw9IiM2YTczN2QiIC8+PC9zdmc+" alt="Email" align="top" height="25" />lssg97@163.com</a>
 </p>

@@ -1,32 +1,56 @@
 -- =============================================================
--- GPU Monitoring Optimizer v6
+-- GPU Monitoring Optimizer v7
 -- Author: Lssg97
--- Developed and modified using DeepSeek AI on November 9, 2026.
+-- Developed and modified using DeepSeek AI on December 4, 2026.
 -- =============================================================
 
 
 
 -- 定义 GPU 引擎类型白名单
-local ENGINES = {
-    "3D", "Copy", "VideoEncode", "VideoDecode", "VideoProcessing", "LegacyOverlay", "GDIRender", "Compute", "Security", "Graphics", "VR", "Cuda"
-    -- , "VideoCodec", "VideoJPEG", "Timer", "JPEGDecode", "OFA", "GSC"
+local NEWENGINES = {
+    "3D", "Copy", "VideoEncode", "VideoDecode", "VideoProcessing", "VideoCodec", "Overlay", "Security", "Graphics", "JPEG", "Compute", "Other"
 }
 
+-- 兼容层名单（ini 中的引擎类型）
+local ENGINES = {
+    "3D", "Copy", "VideoEncode", "VideoDecode", "VideoProcessing", "LegacyOverlay", "GDIRender", "Compute", "Security", "Graphics", "VR", "Cuda"
+}
 
 -- 去除获取名称中的空格和下划线，匹配为白名单中的标准引擎类型（忽略大小写）
 local function normalizeEngine(raw)
-    if not raw then return nil end
-    local key = raw:gsub("[%s_]+", ""):lower()
-    for _, e in ipairs(ENGINES) do
-        if key:find(e:lower(), 1, true) then return e end
-    end
-    -- 去除 NPU 引擎
-    if key == "neural" then return nil end
-    return "Other"
+    if raw then
+        local key = raw:gsub("[%s_]+", ""):gsub("%d+$", ""):lower()
+        for _, e in ipairs(NEWENGINES) do
+            if key:find(e:lower(), 1, true) then return e end
+        end
+        if key == "crypto" or key == "gsc" then
+            return "Security"
+        elseif key == "gdirender" or key == "vr" or key == "timer" then
+            return "Graphics"
+        elseif key == "cuda" or key == "ofa" then
+            return "Compute"
+        -- 去除 NPU 引擎
+        elseif key == "neural" then
+            return nil
+        end
+        -- 其余引擎全部归入 "Other"
+        return "Other"
+    else return nil end
+end
+
+-- 引擎名转换到兼容层
+local function transformEngine(newName)
+    if newName then
+        if newName == "VideoCodec" then return "LegacyOverlay"
+        elseif newName == "Overlay" then return "GDIRender"
+        elseif newName == "JPEG" then return "VR"
+        elseif newName == "Other" then return "Cuda"
+        else return newName end
+    else return nil end
 end
 
 local function extractEngine(instName)
-    return normalizeEngine(instName:match("engtype_(.+)%d*$"))
+    return transformEngine(normalizeEngine(instName:match("engtype_(.*)$")))
 end
 
 
@@ -150,8 +174,10 @@ local function writeTopNamesByEngine(items, luid, engines, prefix, pidToName)
     for _, e in ipairs(engines) do
         local top  = topByEngine[e]
         local name = "N/A"
-		-- 若当前引擎存在最大占用进程 PID 且能在 pidToName 字典（主函数中生成）查询到进程名，就写入 "Lua_…_…_TopName" 变量（替代 Measure…GPU…）
-        if top.pid ~= "" and pidToName[top.pid] then name = pidToName[top.pid] end
+		-- 若当前引擎存在最大占用进程 PID 且能在 pidToName 字典（主函数中生成）查询到进程名，就将进程名写入 "Lua_…_…_TopName" 变量（替代 Measure…GPU…），否则写成 "PID xxxx" 格式的 PID 值。
+        if top.pid ~= "" then
+            name = pidToName[top.pid] or ("PID " .. top.pid)
+        end
         SKIN:Bang("!SetVariable", "Lua_" .. prefix .. "_" .. e .. "_TopName", name)
     end
 end
@@ -189,6 +215,11 @@ function Initialize()
     end
     -- 重绑定 Meter 数据源到脚本生成的皮肤变量
     rebindAll()
+    -- 重写 ToolTipText，匹配到正确的引擎名
+    local ttInt = "						#CRLF#  #GPUENGINES#		 #GPUUTILIZATION#	#LARGESTUSER#	#CRLF##CRLF#[\\x25CF] 3D			 [MeasureIntegratedGPU3DTotalRevise:2]	%	[MeasureIntegratedGPU3DRevise]#CRLF#[\\x25CF] Copy			 [MeasureIntegratedGPUCopyTotalRevise:2]	%	[MeasureIntegratedGPUCopyRevise]#CRLF#[\\x25CF] Video Encode  	 [MeasureIntegratedGPUVideoEncodeTotalRevise:2]	%	[MeasureIntegratedGPUVideoEncodeRevise]#CRLF#[\\x25CF] Video Decode  	 [MeasureIntegratedGPUVideoDecodeTotalRevise:2]	%	[MeasureIntegratedGPUVideoDecodeRevise]#CRLF#[\\x25CF] Video Processing	 [MeasureIntegratedGPUVideoProcessingTotalRevise:2]	%	[MeasureIntegratedGPUVideoProcessingRevise]#CRLF#[\\x25CF] Video Codec		 [MeasureIntegratedGPULegacyOverlayTotalRevise:2]	%	[MeasureIntegratedGPULegacyOverlayRevise]#CRLF#[\\x25CF] Overlay		 [MeasureIntegratedGPUGDIRenderTotalRevise:2]	%	[MeasureIntegratedGPUGDIRenderRevise]#CRLF#[\\x25CF] Compute		 [MeasureIntegratedGPUComputeTotalRevise:2]	%	[MeasureIntegratedGPUComputeRevise]#CRLF#[\\x25CF] Security		 [MeasureIntegratedGPUSecurityTotalRevise:2]	%	[MeasureIntegratedGPUSecurityRevise]#CRLF#[\\x25CF] Graphics		 [MeasureIntegratedGPUGraphicsTotalRevise:2]	%	[MeasureIntegratedGPUGraphicsRevise]#CRLF#[\\x25CF] JPEG			 [MeasureIntegratedGPUVRTotalRevise:2]	%	[MeasureIntegratedGPUVRRevise]#CRLF#[\\x25CF] Other			 [MeasureIntegratedGPUCudaTotalRevise:2]	%	[MeasureIntegratedGPUCudaRevise]"
+    local ttDis = "						#CRLF#  #GPUENGINES#		 #GPUUTILIZATION#	#LARGESTUSER#	#CRLF##CRLF#[\\x25CF] 3D			 [MeasureDiscreteGPU3DTotalRevise:2]	%	[MeasureDiscreteGPU3DRevise]#CRLF#[\\x25CF] Copy			 [MeasureDiscreteGPUCopyTotalRevise:2]	%	[MeasureDiscreteGPUCopyRevise]#CRLF#[\\x25CF] Video Encode  	 [MeasureDiscreteGPUVideoEncodeTotalRevise:2]	%	[MeasureDiscreteGPUVideoEncodeRevise]#CRLF#[\\x25CF] Video Decode  	 [MeasureDiscreteGPUVideoDecodeTotalRevise:2]	%	[MeasureDiscreteGPUVideoDecodeRevise]#CRLF#[\\x25CF] Video Processing	 [MeasureDiscreteGPUVideoProcessingTotalRevise:2]	%	[MeasureDiscreteGPUVideoProcessingRevise]#CRLF#[\\x25CF] Video Codec		 [MeasureDiscreteGPULegacyOverlayTotalRevise:2]	%	[MeasureDiscreteGPULegacyOverlayRevise]#CRLF#[\\x25CF] Overlay		 [MeasureDiscreteGPUGDIRenderTotalRevise:2]	%	[MeasureDiscreteGPUGDIRenderRevise]#CRLF#[\\x25CF] Compute		 [MeasureDiscreteGPUComputeTotalRevise:2]	%	[MeasureDiscreteGPUComputeRevise]#CRLF#[\\x25CF] Security		 [MeasureDiscreteGPUSecurityTotalRevise:2]	%	[MeasureDiscreteGPUSecurityRevise]#CRLF#[\\x25CF] Graphics		 [MeasureDiscreteGPUGraphicsTotalRevise:2]	%	[MeasureDiscreteGPUGraphicsRevise]#CRLF#[\\x25CF] JPEG			 [MeasureDiscreteGPUVRTotalRevise:2]	%	[MeasureDiscreteGPUVRRevise]#CRLF#[\\x25CF] Other			 [MeasureDiscreteGPUCudaTotalRevise:2]	%	[MeasureDiscreteGPUCudaRevise]"
+    SKIN:Bang("!SetOption", "MeterIntegratedGPUUsedPercentual", "ToolTipText", ttInt)
+    SKIN:Bang("!SetOption", "MeterDiscreteGPUUsedPercentual", "ToolTipText", ttDis)
 end
 
 
@@ -231,7 +262,9 @@ function Update()
     end
 	-- 全局 GPU 最大占用进程名匹配，写入 "Lua_TopGPU_Name" 和 "Lua_TopGPU_Percent" 变量
     local topName = "System"
-    if topPID ~= "" and pidToName[topPID] then topName = pidToName[topPID] end
+    if topPID ~= "" then
+        topName = pidToName[topPID] or ("PID " .. topPID)
+    end
     SKIN:Bang("!SetVariable", "Lua_TopGPU_Name", topName)
     SKIN:Bang("!SetVariable", "Lua_TopGPU_Percent", string.format("%.0f", math.min(maxVal, 100)))
 	-- Bar Meter 相关计算

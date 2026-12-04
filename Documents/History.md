@@ -2,6 +2,13 @@
 
 
 
+#### 2026年12月4日
+
+<img src="https://img.shields.io/badge/-%E4%BC%98%E5%8C%96-green?style=plastic" alt="优化" align="top" height="24" />　　根据 Microsoft 官方给出的“DXGK_ENGINE_TYPE”对 GPU 引擎重新分类，包含了更全面的 GPU 引擎信息（仅脚本实现，原生方式保持原状）。
+
+<img src="https://img.shields.io/badge/-%E4%BF%AE%E5%A4%8D-yello?style=plastic" alt="修复" align="top" height="24" />　　修复了 GPU 引擎最大占用进程监测的一个隐形错误：若 PID 没能成功匹配进程名，会显示错误的信息（仅脚本实现，原生方式未修复）。
+
+
 #### 2026年12月1日
 
 <img src="https://img.shields.io/badge/-%E6%96%B0%E5%A2%9E-blue?style=plastic" alt="新增" align="top" height="24" />　　增加对区分性能核心和能效核心的现代 CPU 的识别。包括对更多逻辑核心数量可能性的识别，及突出显示能效核心）。

@@ -34,7 +34,7 @@ The all-new **4.0** version significantly optimizes skin performance by calling 
 
 ### Requirements
 
-*  **System:** DSM requires at least **Windows&reg; 7 SP1** for minimal information display. To display all its features, the skin requires a **64-bit Windows&reg; 10 Redstone 5 (1809)** or later system.
+*  **System:** DSM requires at least **Windows<sup>&reg;</sup> 7 SP1** for minimal information display. To display all its features, the skin requires a **64-bit Windows<sup>&reg;</sup> 10 Redstone 5 (1809)** or later system.
 
 *  **Environment:** [**.NET Framework 4.5**](https://www.microsoft.com/zh-cn/download/details.aspx?id=30653) or later, also the [**PawnIO**](https://pawnio.eu) driver and [**Sysinternals Suite**](https://apps.microsoft.com/detail/9p7knl5rwt25) installed.
 
@@ -47,7 +47,7 @@ The all-new **4.0** version significantly optimizes skin performance by calling 
 
 　　Official releases of DSM are packaged using **Rainmeter Skin Packager**, and the installer extension is `.rmskin`. Users who already have Rainmeter can directly [**download**](../../releases/download/v4.0/DetailedSystemMonitor_v_4.0.rmskin) the latest installer package from this repository to their computer and double-click the file to install.
 
-*  After installing the skin on **Windows&reg; 7**, users also need to install the [**font fix patch**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin); otherwise, the skin will display incorrectly. Download and install it directly. Users on operating systems other than **Windows&reg; 7** do not need to install this patch.
+*  After installing the skin on **Windows<sup>&reg;</sup> 7**, users also need to install the [**font fix patch**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin); otherwise, the skin will display incorrectly. Download and install it directly. Users on operating systems other than **Windows<sup>&reg;</sup> 7** do not need to install this patch.
 
 *  When installing the skin, please select only the plugins compatible with your computer as much as possible. If your computer has only an **NVIDIA** GPU, check only `NvidiaGPU.dll` in the plugin list (as shown below); if it has only an **AMD** GPU, check only `AMDPlugin.dll`.
 
@@ -98,7 +98,7 @@ If your problem is not in the list above, you can submit an <a href="../../issue
 
 ### License
 
-　　All text content in the [**GitHub**](https://github.com/Lssg97/DetailedSystemMonitor) and [**Gitee**](https://gitee.com/Lssg97/DetailedSystemMonitor) repositories for DSM project, except the [Plugins](Plugins) folder, is provided under the [**Creative Commons Attribution-NonCommercial-ShareAlike 3.0**](LICENSE.md) license, and additional terms may apply. The [Plugins](Plugins) folder contains the source code of plugins used by DSM, which are adapted to different sharing licenses according to the original plugin developers or upstream dependencies.
+　　Starting from version 4.0, all text content in the [**GitHub**](https://github.com/Lssg97/DetailedSystemMonitor) and [**Gitee**](https://gitee.com/Lssg97/DetailedSystemMonitor) repositories for DSM project, except the [Plugins](Plugins) folder, is provided under the [**&copy; Creative Commons Attribution-ShareAlike 4.0 International**](LICENSE.md) license, and additional terms may apply. The [Plugins](Plugins) folder contains the source code of plugins used by DSM, which are adapted to different sharing licenses according to the original plugin developers or upstream dependencies.
 
 　　The content of this repository is jointly owned by **all editors**. By publishing content in this repository, you agree to share the content you edit **freely and without compensation** with other editors.
 

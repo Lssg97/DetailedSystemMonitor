@@ -35,7 +35,7 @@
 
 ### 运行要求
 
-*  **系统要求：** 该皮肤至少需要 **Windows&reg; 7 SP1** 系统来满足最低程度的信息展示。若要使皮肤展示其全部功能，则需要 **64** 位 **Windows&reg; 10 Redstone 5 (1809)** 或更高版本系统。
+*  **系统要求：** 该皮肤至少需要 **Windows<sup>&reg;</sup> 7 SP1** 系统来满足最低程度的信息展示。若要使皮肤展示其全部功能，则需要 **64** 位 **Windows<sup>&reg;</sup> 10 Redstone 5 (1809)** 或更高版本系统。
 
 *  **环境要求：** [**.NET Framework 4.5**](https://www.microsoft.com/zh-cn/download/details.aspx?id=30653) 或更高版本，且已安装 [**PawnIO**](https://pawnio.eu) 驱动和 [**Sysinternals**](https://apps.microsoft.com/detail/9p7knl5rwt25) 套件。
 
@@ -48,7 +48,7 @@
 
 　　该皮肤的官方发行版会使用 Rainmeter 自带皮肤打包器进行打包，安装包扩展名为 `.rmskin`。已经拥有 Rainmeter 软件的用户可在此仓库直接 [**下载**](../../releases/download/v4.0/DetailedSystemMonitor_v_4.0.rmskin) 最新的版本安装包到您的计算机，直接双击文件安装。
 
-*  **Windows&reg; 7** 操作系统用户安装皮肤后，还需要安装 [**字体修复补丁**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin)，否则皮肤会显示异常。下载完成直接安装即可。非 **Windows&reg; 7** 操作系统用户则无需安装该补丁。
+*  **Windows<sup>&reg;</sup> 7** 操作系统用户安装皮肤后，还需要安装 [**字体修复补丁**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin)，否则皮肤会显示异常。下载完成直接安装即可。非 **Windows<sup>&reg;</sup> 7** 操作系统用户则无需安装该补丁。
 
 *  安装皮肤时，请尽可能仅选择适配您计算机的插件。如您的计算机仅有 **NVIDIA** 显卡，请在插件栏中只勾选 `NvidiaGPU.dll`（如下图所示）；仅有 **AMD** 显卡则只勾选 `AMDPlugin.dll`。
 
@@ -98,7 +98,7 @@
 
 ### 相关协议
 
-　　该皮肤项目所在的 [**GitHub**](https://github.com/Lssg97/DetailedSystemMonitor) 仓库和 [**Gitee**](https://gitee.com/Lssg97/DetailedSystemMonitor) 仓库中除 [Plugins](Plugins) 文件夹外的所有文本内容，均在 [**知识共享 (Creative Commons) 署名-非商业性使用-相同方式共享 3.0**](LICENSE.md) 协议下提供，附加条款亦可能应用。[Plugins](Plugins) 文件夹内包含该皮肤使用的插件源码，根据原插件开发者或上游依赖而适配不同共享协议。
+　　从 4.0 版本开始，该皮肤项目所在的 [**GitHub**](https://github.com/Lssg97/DetailedSystemMonitor) 仓库和 [**Gitee**](https://gitee.com/Lssg97/DetailedSystemMonitor) 仓库中除 [Plugins](Plugins) 文件夹外的所有文本内容，均在 [**&copy; 知识共享 署名-相同方式共享 4.0**](LICENSE.md) 协议下提供，附加条款亦可能应用。[Plugins](Plugins) 文件夹内包含该皮肤使用的插件源码，根据原插件开发者或上游依赖而适配不同共享协议。
 
 　　本仓库内容归 **全体编辑者** 共同所有，在本仓库里发布内容即表示您允许将您编辑的内容 **无偿且自由** 地分享给其他编辑者。
 

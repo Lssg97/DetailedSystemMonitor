@@ -8,7 +8,7 @@
 //
 
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 0,2,0,0
+ FILEVERSION 0,2,1,0
  PRODUCTVERSION 2,5,0,1842
  FILEFLAGSMASK 0x17L
 #ifdef _DEBUG
@@ -24,7 +24,7 @@ BEGIN
     BEGIN
         BLOCK "040904E4"
         BEGIN
-            VALUE "FileVersion", "0.2.0.0"
+            VALUE "FileVersion", "0.2.1.0"
             VALUE "LegalCopyright", "© 2020 - CrazyCat404"
 
             // Don't change the entries below!

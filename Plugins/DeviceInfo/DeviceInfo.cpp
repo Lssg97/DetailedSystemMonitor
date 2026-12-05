@@ -555,10 +555,12 @@ std::vector<DeviceClass> getDevicesInfo(void* rmForLog)   // 枚举当前系统�
 
 	for (size_t j = 0; j < Devices.size(); j++) // 设置每个类的设备数量
 	{
-		Devices[j].num = std::to_wstring(Devices[j].Desc.size());   // 数量转字符串
-		std::sort(Devices[j].Desc.begin(), Devices[j].Desc.end(),    // 对类内设备按名称排序
-			[](const DeviceInfo& p1, const DeviceInfo& p2) {        // 比较两个设备
-				return wcscmp(p1.DescName.c_str(), p2.DescName.c_str()) < 0;   // 按宽字符字典序
+		Devices[j].num = std::to_wstring(Devices[j].Desc.size());    // 数量转字符串
+		std::sort(Devices[j].Desc.begin(), Devices[j].Desc.end(),    // 对类内设备排序
+			[](const DeviceInfo& p1, const DeviceInfo& p2) {         // 比较两个设备
+				if (p1.HasLuid != p2.HasLuid)                        // 一个有 LUID、一个没有
+					return p1.HasLuid;                               // 有 LUID 的排前面（物理显卡优先于虚拟显卡）
+				return wcscmp(p1.DescName.c_str(), p2.DescName.c_str()) < 0;   // 同状态按描述名字典序
 			});
 	}
 	std::sort(Devices.begin(), Devices.end(),                        // 对所有类按类名排序

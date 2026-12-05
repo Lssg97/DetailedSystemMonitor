@@ -2,6 +2,11 @@
 
 
 
+#### 2026年12月5日
+
+<img src="https://img.shields.io/badge/-%E4%BF%AE%E5%A4%8D-yello?style=plastic" alt="修复" align="top" height="24" />　　修改了“DeviceInfo”插件对“Display”设备的排序方式，以修复拥有较多虚拟显卡的电脑可能无法正常识别显卡的问题。
+
+
 #### 2026年12月4日
 
 <img src="https://img.shields.io/badge/-%E4%BC%98%E5%8C%96-green?style=plastic" alt="优化" align="top" height="24" />　　根据 Microsoft 官方给出的“DXGK_ENGINE_TYPE”对 GPU 引擎重新分类，包含了更全面的 GPU 引擎信息（仅脚本实现，原生方式保持原状）。

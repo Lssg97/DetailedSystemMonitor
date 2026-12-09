@@ -28,6 +28,7 @@
 ### [**DeviceDesc**](./README.md#devicedesc)
 
 　默认值：`DeviceDesc=1`。指定该类别下的第 **N** 个设备。有效值是正整数，范围不超过该类别下的总设备数量。其他无效值则会让插件返回空字符串。
+
 > 注：设备排序通常按设备描述名称排序，和设备管理器中展示的顺序一致。唯一例外的是 "显示适配器" 类设备，在这里非虚拟显卡会排在前面。
 
 ### [**Type**](./README.md#type)
@@ -53,7 +54,7 @@
 
 如：`LeftMouseUpAction=!CommandMeasure "MeasureName" "Update"`
 
-> 该指令最小刷新间隔限制 1 秒。1 秒内重复触发会被忽略，并写入一条 Rainmeter 警告日志。刷新后设备顺序可能变化，依赖 DeviceDesc 索引的 Measure 可能需要重新确认。
+> 注：该指令最小刷新间隔限制 1 秒。1 秒内重复触发会被忽略，并向 Rainmeter 写入一条警告日志。刷新后设备顺序可能变化，依赖 DeviceDesc 索引的 Measure 可能需要重新确认。
 
 
 ## 调用函数()

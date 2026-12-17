@@ -15,12 +15,12 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="NvidiaGPU.cpp">
+    <ClCompile Include="NGPUInfo.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="NvidiaGPU.rc">
+    <ResourceCompile Include="NGPUInfo.rc">
       <Filter>资源文件</Filter>
     </ResourceCompile>
   </ItemGroup>
@@ -28,7 +28,16 @@
     <ClInclude Include="..\API\Rainmeter\RainmeterAPI.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="..\API\NVIDIA\nvapi.h">
+    <ClInclude Include="..\API\NVIDIA\NVAPI\nvapi.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\API\NVIDIA\NVML\nvml.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CallNVAPI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CallNVML.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>

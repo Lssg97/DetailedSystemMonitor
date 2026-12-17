@@ -41,7 +41,7 @@
 
 *  **软件要求：** [**Rainmeter 4.5.1 r3540**](https://www.rainmeter.net/) 或更高版本。
 
-*  **其它要求：** 用户须**以管理员身份运行** Rainmeter 来成功获取 CPU 温度。关于如何设置**以管理员身份自启动 Rainmeter**，请查看 [**问题解答 #6**](Documents/Q%26A.md#6-%E4%B8%BA%E4%BB%80%E4%B9%88-cpu-%E6%B8%A9%E5%BA%A6-%E6%98%BE%E7%A4%BA%E4%B8%BA-na)。
+*  **其它要求：** 用户须**以管理员身份运行** Rainmeter 来成功获取 CPU 温度和 TCP 最大占用进程。关于如何设置**以管理员身份自启动 Rainmeter**，请查看 [**问题解答 #6**](Documents/Q%26A.md#6-%E4%B8%BA%E4%BB%80%E4%B9%88-cpu-%E6%B8%A9%E5%BA%A6-%E6%98%BE%E7%A4%BA%E4%B8%BA-na)。
 
 
 ### 安装方法
@@ -109,7 +109,7 @@
 
 　　该皮肤最初版本源自互联网，但原作者、创作时间等信息均已无从考证。本人于 2010 年得到该皮肤的原始版本副本，自 2015 年开始致力于维护该皮肤，并在 [雨滴美化社区](https://bbs.rainmeter.cn/) 发布过多次独立的版本更新（<https://bbs.rainmeter.cn/thread-141896-1-1.html>）。维护至今，该皮肤无论是结构上还是内容上都已和原始版本大相径庭，属于高度演绎作品。为致敬原始版本作者，该皮肤将继续作为原始版本的延续而发展。
 
-　　该皮肤使用了四个其他开发者制作的 Rainmeter 第三方插件：[AMDPlugin.dll](https://forum.rainmeter.net/viewtopic.php?f=128&t=36120)（NaliLord）、[NvidiaGPU.dll](https://tieba.baidu.com/p/3242119308)（IZZZZZI）、[NetworkMonitor.dll](https://tieba.baidu.com/p/7750895623)（奴家可是贤狼）和 DeviceInfo.dll（[a1091817957](https://tieba.baidu.com/home/main/?un=a1091817957)）；旧版本皮肤还曾使用过 [AMDTemperature.dll](https://tieba.baidu.com/p/2221203992)（z100s）和 [CPUTemp.dll](https://tieba.baidu.com/p/6855002141)（DeadUniverse）；GPU Bar 配色方案由 [mzflh](https://tieba.baidu.com/home/main/?un=mzflh) 提供。感谢各位的技术支持和帮助。
+　　该皮肤使用了两个其他开发者制作的 Rainmeter 第三方插件：[AMDPlugin.dll](https://forum.rainmeter.net/viewtopic.php?f=128&t=36120)（NaliLord）和 [NetworkMonitor.dll](https://tieba.baidu.com/p/7750895623)（奴家可是贤狼）；旧版本皮肤还曾使用过 [AMDTemperature.dll](https://tieba.baidu.com/p/2221203992)（z100s）、[NvidiaGPU.dll](https://tieba.baidu.com/p/3242119308)（IZZZZZI）和 [CPUTemp.dll](https://tieba.baidu.com/p/6855002141)（DeadUniverse）；GPU Bar 配色方案由 [mzflh](https://tieba.baidu.com/home/main/?un=mzflh) 提供。感谢以上各位的技术支持和帮助。
 
 
 ### 联系作者

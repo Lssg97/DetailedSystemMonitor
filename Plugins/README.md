@@ -11,9 +11,9 @@
 
 * **[NetworkMonitor](NetworkMonitor)：** 源自 <a href="https://github.com/Gon-Emiya/HDBRainmeterPlugin"><sub><img src="https://img.shields.io/badge/-Gon--Emiya%2FHDBRainmeterPlugin-rgba(240%2C246%2C252%2C40%25)?logo=github&logoColor=333333" alt="NetworkMonitor" align="top" height="20" /></sub></a> 项目；
 
-* **[NvidiaGPU](NvidiaGPU)：** 源自 <a href="https://tieba.baidu.com/p/3242119308"><sub><img src="https://img.shields.io/badge/-IZZZZZI%20%2F%E3%80%90%E6%8A%80%E6%9C%AF%E4%BA%A4%E6%B5%81%E3%80%91NvidiaGPU%E6%8F%92%E4%BB%B6%EF%BC%9A%E8%8E%B7%E5%8F%96GPU%E6%B8%A9%E5%BA%A6%E5%8F%8A%E4%BD%BF%E7%94%A8%E7%8E%87-rgba(240%2C246%2C252%2C40%25)?logo=baidu&logoColor=333333" alt="NvidiaGPU" align="top" height="20" /></sub></a> 公开代码；
+* **[NGPUInfo](NGPUInfo)：** 该皮肤原生插件。双 API 可监测指标和优先级参考了 <a href="https://github.com/Kurou-kun/NativeHardwareMonitor/wiki/Metrics-Reference#gpu"><sub><img src="https://img.shields.io/badge/-Kurou--kun%2FNativeHardwareMonitor-rgba(240%2C246%2C252%2C40%25)?logo=github&logoColor=333333" alt="NativeHardwareMonitor" align="top" height="20" /></sub></a> 项目；
 
-* **[PawnTemp](PawnTemp)：** 该皮肤原生插件。
+* **[PawnTemp](PawnTemp)：** 该皮肤原生插件。部分型号的 AMD CPU 温度偏移数据参考了 <a href="https://github.com/LibreHardwareMonitor/LibreHardwareMonitor"><sub><img src="https://img.shields.io/badge/-LibreHardwareMonitor%2FLibreHardwareMonitor-rgba(240%2C246%2C252%2C40%25)?logo=github&logoColor=333333" alt="AMDPlugin" align="top" height="20" /></sub></a> 项目。
 
 
 ### 用法

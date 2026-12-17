@@ -40,7 +40,7 @@ The all-new **4.0** version significantly optimizes skin performance by calling 
 
 *  **Software:** [**Rainmeter 4.5.1 r3540**](https://www.rainmeter.net/) or later.
 
-*  **Other:** Users must **run Rainmeter as Administrator** to successfully obtain CPU temperature. For how to set Rainmeter to **start automatically as Administrator**, please see [**FAQ #6**](Documents/Q%26A.md#6-%E4%B8%BA%E4%BB%80%E4%B9%88-cpu-%E6%B8%A9%E5%BA%A6-%E6%98%BE%E7%A4%BA%E4%B8%BA-na) (Simplified Chinese).
+*  **Other:** Users must **run Rainmeter as Administrator** to successfully obtain CPU temperature and identify the process with the highest TCP rate. For how to set Rainmeter to **start automatically as Administrator**, please see [**FAQ #6**](Documents/Q%26A.md#6-%E4%B8%BA%E4%BB%80%E4%B9%88-cpu-%E6%B8%A9%E5%BA%A6-%E6%98%BE%E7%A4%BA%E4%B8%BA-na) (Simplified Chinese).
 
 
 ### Installation
@@ -109,7 +109,7 @@ If your problem is not in the list above, you can submit an <a href="../../issue
 
 　　The original version of this skin came from the Internet, but information such as the original author and creation time can no longer be verified. I obtained a copy of the original version of this skin in 2010, began maintaining it in 2015, and have released multiple independent version updates in [Chinese Rainmeter Community](https://bbs.rainmeter.cn/) (https://bbs.rainmeter.cn/thread-141896-1-1.html). Through maintenance to date, DSM has become very different from the original version in both structure and content, so is a highly derivative work. To pay tribute to the author of the original version, DSM will continue to develop as a continuation of the original version.
 
-　　DSM uses four Rainmeter third-party plugins created by other developers: [AMDPlugin.dll](https://forum.rainmeter.net/viewtopic.php?f=128&t=36120) (NaliLord), [NvidiaGPU.dll](https://tieba.baidu.com/p/3242119308) (IZZZZZI), [NetworkMonitor.dll](https://tieba.baidu.com/p/7750895623) (奴家可是贤狼), and DeviceInfo.dll ([a1091817957](https://tieba.baidu.com/home/main/?un=a1091817957)); older versions of DSM also used [AMDTemperature.dll](https://tieba.baidu.com/p/2221203992) (z100s) and [CPUTemp.dll](https://tieba.baidu.com/p/6855002141) (DeadUniverse); the GPU Bar color scheme was provided by [mzflh](https://tieba.baidu.com/home/main/?un=mzflh). Thanks to everyone for their technical support and help.
+　　DSM uses two Rainmeter third-party plugins created by other developers: [AMDPlugin.dll](https://forum.rainmeter.net/viewtopic.php?f=128&t=36120) (NaliLord) and [NetworkMonitor.dll](https://tieba.baidu.com/p/7750895623) (奴家可是贤狼); older versions of DSM also used [AMDTemperature.dll](https://tieba.baidu.com/p/2221203992) (z100s), [NvidiaGPU.dll](https://tieba.baidu.com/p/3242119308) (IZZZZZI) and [CPUTemp.dll](https://tieba.baidu.com/p/6855002141) (DeadUniverse); the GPU Bar color scheme was provided by [mzflh](https://tieba.baidu.com/home/main/?un=mzflh). Thanks to everyone for their technical support and help.
 
 
 ### Contact

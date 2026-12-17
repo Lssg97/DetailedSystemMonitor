@@ -19,20 +19,24 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="NvidiaGPU.rc" />
+    <ResourceCompile Include="NGPUInfo.rc" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="NvidiaGPU.cpp" />
+    <ClCompile Include="NGPUInfo.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\API\NVIDIA\nvapi.h" />
+    <ClInclude Include="..\API\NVIDIA\NVAPI\nvapi.h" />
+    <ClInclude Include="..\API\NVIDIA\NVML\nvml.h" />
     <ClInclude Include="..\API\Rainmeter\RainmeterAPI.h" />
+    <ClInclude Include="CallNVAPI.h" />
+    <ClInclude Include="CallNVML.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <ProjectGuid>{015AA517-695B-4972-8828-69CEF7E607D0}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <RootNamespace>PluginEmpty</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>NGPUInfo</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -109,7 +113,7 @@
     </ClCompile>
     <Link>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>..\API\NVIDIA\x86\nvapi.lib;..\API\Rainmeter\x32\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>..\API\NVIDIA\NVAPI\x86\nvapi.lib;..\API\Rainmeter\x32\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <SubSystem>Windows</SubSystem>
     </Link>
   </ItemDefinitionGroup>
@@ -125,7 +129,7 @@
     </ClCompile>
     <Link>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>..\API\NVIDIA\amd64\nvapi64.lib;..\API\Rainmeter\x64\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>..\API\NVIDIA\NVAPI\amd64\nvapi64.lib;..\API\Rainmeter\x64\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <SubSystem>Windows</SubSystem>
     </Link>
     <ResourceCompile>
@@ -149,7 +153,7 @@
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <MergeSections>.rdata=.text</MergeSections>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>..\API\NVIDIA\x86\nvapi.lib;..\API\Rainmeter\x32\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>..\API\NVIDIA\NVAPI\x86\nvapi.lib;..\API\Rainmeter\x32\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <SubSystem>Windows</SubSystem>
     </Link>
   </ItemDefinitionGroup>
@@ -170,7 +174,7 @@
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <MergeSections>.rdata=.text</MergeSections>
       <OptimizeReferences>true</OptimizeReferences>
-      <AdditionalDependencies>..\API\NVIDIA\amd64\nvapi64.lib;..\API\Rainmeter\x64\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>..\API\NVIDIA\NVAPI\amd64\nvapi64.lib;..\API\Rainmeter\x64\Rainmeter.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <SubSystem>Windows</SubSystem>
     </Link>
     <ResourceCompile>

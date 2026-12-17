@@ -30,6 +30,9 @@
     <ClCompile Include="NetworkReader.cpp" />
     <ClCompile Include="TCPPidThread.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="NetworkMonitor.rc" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <ProjectGuid>{B345B17C-92E2-4DEC-B697-A63DD57F60B6}</ProjectGuid>

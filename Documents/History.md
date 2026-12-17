@@ -2,6 +2,13 @@
 
 
 
+#### 2026 年 12 月 17 日
+
+<sub><img src="https://img.shields.io/badge/-%E4%BC%98%E5%8C%96-green?style=plastic" alt="优化" align="top" height="20" /></sub>　　弃用 `NvidiaGPU` 插件，转而使用 `NGPUInfo` 插件。
+
+<sub><img src="https://img.shields.io/badge/-%E5%88%A0%E9%99%A4-red?style=plastic" alt="删除" align="top" height="20" /></sub>　　移除 r210726 更新中的温度补充方案。
+
+
 #### 2026 年 12 月 4 日
 
 <sub><img src="https://img.shields.io/badge/-%E4%BC%98%E5%8C%96-green?style=plastic" alt="优化" align="top" height="20" /></sub>　　根据 Microsoft 官方给出的 `DXGK_ENGINE_TYPE` 对 GPU 引擎重新分类，包含了更全面的 GPU 引擎信息（仅脚本实现，原生方式保持原状）。

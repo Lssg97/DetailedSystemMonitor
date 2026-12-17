@@ -45,7 +45,7 @@ The all-new **4.0** version significantly optimizes skin performance by calling 
 
 ### Installation
 
-　　Official releases of DSM are packaged using **Rainmeter Skin Packager**, and the installer extension is `.rmskin`. Users who already have Rainmeter can directly [**download**](../../releases/download/v4.0/DetailedSystemMonitor_v_4.0.rmskin) the latest installer package from this repository to their computer and double-click the file to install.
+　　Official releases of DSM are packaged using **Rainmeter Skin Packager**, and the installer extension is `.rmskin`. Users who already have Rainmeter can directly [**download**](../../releases/download/v4.0.a/DetailedSystemMonitor_v_4.0_Beta.rmskin) the latest installer package from this repository to their computer and double-click the file to install.
 
 *  After installing the skin on **Windows<sup>&reg;</sup> 7**, users also need to install the [**font fix patch**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin), otherwise, the skin will display incorrectly. Download and install it directly. Users on operating systems other than **Windows<sup>&reg;</sup> 7** do not need to install this patch.
 

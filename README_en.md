@@ -49,7 +49,7 @@ The all-new **4.0** version significantly optimizes skin performance by calling 
 
 *  After installing the skin on **Windows<sup>&reg;</sup> 7**, users also need to install the [**font fix patch**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin), otherwise, the skin will display incorrectly. Download and install it directly. Users on operating systems other than **Windows<sup>&reg;</sup> 7** do not need to install this patch.
 
-*  When installing the skin, please select only the plugins compatible with your computer as much as possible. If your computer has only an **NVIDIA** GPU, check only `NvidiaGPU.dll` in the plugin list (as shown below); if it has only an **AMD** GPU, check only `AMDPlugin.dll`.
+*  When installing the skin, please select only the plugins compatible with your computer as much as possible. If your computer has only an **NVIDIA** GPU, check only `NGPUInfo.dll` in the plugin list (as shown below); if it has only an **AMD** GPU, check only `AGPUInfo.dll`.
 
 <p align="center">
   <img src="Images/3.webp" alt="Installation interface" title="Installation interface" />

@@ -50,7 +50,7 @@
 
 *  **Windows<sup>&reg;</sup> 7** 操作系统用户安装皮肤后，还需要安装 [**字体修复补丁**](../../releases/download/v3.3/DetailedSystemMonitor_v_FixFont.rmskin)，否则皮肤会显示异常。下载完成直接安装即可。非 **Windows<sup>&reg;</sup> 7** 操作系统用户则无需安装该补丁。
 
-*  安装皮肤时，请尽可能仅选择适配您计算机的插件。如您的计算机仅有 **NVIDIA** 显卡，请在插件栏中只勾选 `NvidiaGPU.dll`（如下图所示）；仅有 **AMD** 显卡则只勾选 `AMDPlugin.dll`。
+*  安装皮肤时，请尽可能仅选择适配您计算机的插件。如您的计算机仅有 **NVIDIA** 显卡，请在插件栏中只勾选 `NGPUInfo.dll`（如下图所示）；仅有 **AMD** 显卡则只勾选 `AGPUInfo.dll`。
 
 <p align="center">
   <img src="Images/3.webp" alt="安装界面" title="安装界面" />

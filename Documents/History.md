@@ -2,6 +2,13 @@
 
 
 
+#### 2026 年 12 月 24 日
+
+<sub><img src="https://img.shields.io/badge/-%E4%BC%98%E5%8C%96-green?style=plastic" alt="优化" align="top" height="20" /></sub>　　弃用 `AMDPlugin` 插件，转而使用 `AGPUInfo` 插件。
+
+<sub><img src="https://img.shields.io/badge/-%E4%BF%AE%E5%A4%8D-yello?style=plastic" alt="修复" align="top" height="20" /></sub>　　修复了 GPU 引擎信息在部分计算机上的对齐显示问题。
+
+
 #### 2026 年 12 月 17 日
 
 <sub><img src="https://img.shields.io/badge/-%E4%BC%98%E5%8C%96-green?style=plastic" alt="优化" align="top" height="20" /></sub>　　弃用 `NvidiaGPU` 插件，转而使用 `NGPUInfo` 插件。

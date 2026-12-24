@@ -5,7 +5,7 @@
 
 　　本文件夹内包含该皮肤使用的所有第三方 Rainmeter 插件源码及开发环境。这些源码部分来自其他开发者授权或已公开内容。包括：
 
-* **[AMDPlugin](AMDPlugin)：** 源自 <a href="https://github.com/nalilord/AMDPlugin"><sub><img src="https://img.shields.io/badge/-nalilord%2FAMDPlugin-rgba(240%2C246%2C252%2C40%25)?logo=github&logoColor=333333" alt="AMDPlugin" align="top" height="20" /></sub></a> 项目；
+* **[AGPUInfo](AGPUInfo)：** 该皮肤原生插件。双 API 可监测指标和优先级参考了 <a href="https://github.com/Kurou-kun/NativeHardwareMonitor/wiki/Metrics-Reference#gpu"><sub><img src="https://img.shields.io/badge/-Kurou--kun%2FNativeHardwareMonitor-rgba(240%2C246%2C252%2C40%25)?logo=github&logoColor=333333" alt="NativeHardwareMonitor" align="top" height="20" /></sub></a> 和 <a href="https://github.com/nalilord/AMDPlugin"><sub><img src="https://img.shields.io/badge/-nalilord%2FAMDPlugin-rgba(240%2C246%2C252%2C40%25)?logo=github&logoColor=333333" alt="AMDPlugin" align="top" height="20" /></sub></a> 项目；
 
 * **[DeviceInfo](DeviceInfo)：** 该皮肤原生插件。由 [a1091817957](https://tieba.baidu.com/home/main/?un=a1091817957) 授权使用并二次开发；
 

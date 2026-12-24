@@ -855,30 +855,25 @@ static void ReportErrorIfAny(MeasureData* m) {
     const wchar_t* msg = L"";
     switch (err) {
     case ERR_OPEN_DEVICE:
-        msg = L"[PawnTemp] 无法打开 PawnIO 设备。请确认已安装 PawnIO 驱动，"
-              L"且 Rainmeter 以管理员身份运行。";
+        msg = L"[PawnTemp] Failed to open PawnIO device.";
         break;
     case ERR_LOAD_MODULE:
-        msg = L"[PawnTemp] 无法加载二进制模块。请联系开发者确认模块"
-              L"是否与当前 PawnIO 版本兼容。";
+        msg = L"[PawnTemp] Failed to load binary module.";
         break;
     case ERR_UNSUPPORTED_CPU_FAMILY:
-        msg = L"[PawnTemp] 不支持的 CPU 家族。本插件支持 Intel 及 "
-              L"AMD 0Fh~1Ah。";
+        msg = L"[PawnTemp] Unsupported CPU family.";
         break;
     case ERR_ENUM_CORES:
-        msg = L"[PawnTemp] 无法枚举物理核心。";
+        msg = L"[PawnTemp] Failed to enumerate physical cores.";
         break;
     case ERR_PCI_MUTEX:
-        msg = L"[PawnTemp] 无法获取 PCI 互斥体。"
-              L"可能有其他硬件监控软件正在占用 SMN 总线。";
+        msg = L"[PawnTemp] Failed to acquire PCI mutex.";
         break;
     case ERR_READ_TJMAX:
-        msg = L"[PawnTemp] 无法读取 TjMax (MSR 0x1A2)。"
-              L"CPU 过新或 MSR 读取被拒绝。";
+        msg = L"[PawnTemp] Failed to read TjMax (MSR 0x1A2).";
         break;
     default:
-        msg = L"[PawnTemp] 未知错误。";
+        msg = L"[PawnTemp] Unknown error.";
         break;
     }
     RmLog(m->rm, LOG_ERROR, msg);    // Rainmeter 日志接口
